@@ -2,7 +2,7 @@
 
 **PT-BR · [English below](#english)**
 
-Arraste uma criatura de um compêndio D&D 5e para a cena e escolha a aparência do token. A ficha continua vindo do compêndio que você arrastou; só a aparência do token na cena muda.
+Como mestre, arraste uma criatura de um compêndio de D&D 5e para a cena e escolha a aparência do token. A ficha continua vindo do compêndio que você arrastou; só a aparência do token na cena muda.
 
 ## Uso de IA
 
@@ -39,7 +39,7 @@ Uso gratuito, inclusive em mesas pagas e transmissões. Veja a [licença](LICENS
 
 ## English
 
-Drag a creature from a D&D 5e compendium onto the scene and choose how its token looks. The actor sheet still comes from the compendium you dragged it from; only the token's appearance changes.
+As GM, drag a creature from a D&D 5e compendium onto the scene and choose how its token looks. The actor sheet still comes from the compendium you dragged it from; only the token's appearance changes.
 
 ### AI Disclosure
 
