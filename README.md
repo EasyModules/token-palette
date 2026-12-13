@@ -10,6 +10,19 @@ Este módulo foi desenvolvido com o auxílio de ferramentas de programação com
 
 O módulo não usa IA durante o jogo. O seletor de arte foi testado no Foundry VTT 14.368 com D&D 5e 6.1.1.
 
+## Demonstração / Demo
+
+![Token Palette: the Ape picker offers Monster Manual, Player’s Handbook, and SRD 5.2 artwork while keeping the Monster Manual actor sheet.](docs/media/token-palette-ape.gif)
+
+*O Ape com três aparências e a mesma ficha. / Three looks for the Ape, with the same actor sheet.*
+
+<details>
+<summary>Variantes do Gigante das Nuvens / Cloud Giant variants</summary>
+
+![Cloud Giant in Foundry VTT, showing two Monster Manual variants and one SRD 5.2 option.](docs/media/token-palette-cloud-giant.webp)
+
+</details>
+
 ## Como usar
 
 1. Instale o módulo no Foundry em **Add-on Modules → Install Module**, usando o [link do manifesto](https://github.com/EasyModules/token-palette/releases/latest/download/module.json).
