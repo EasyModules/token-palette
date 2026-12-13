@@ -4,6 +4,12 @@
 
 Arraste uma criatura de um compêndio D&D 5e para a cena e escolha a aparência do token. A ficha continua vindo do compêndio que você arrastou; só a aparência do token na cena muda.
 
+## Uso de IA
+
+Este módulo foi desenvolvido com o auxílio de ferramentas de programação com IA, incluindo OpenAI Codex e Neon 4. Esse apoio incluiu escrever código, investigar bugs e preparar a documentação técnica. O responsável pelo módulo orienta o desenvolvimento e cuida das versões publicadas e da manutenção.
+
+O módulo não usa IA durante o jogo. O seletor de arte foi testado no Foundry VTT 14.368 com D&D 5e 6.1.1.
+
 ## Como usar
 
 1. Instale o módulo no Foundry em **Add-on Modules → Install Module**, usando o [link do manifesto](https://github.com/EasyModules/token-palette/releases/latest/download/module.json).
@@ -21,6 +27,14 @@ Uso gratuito, inclusive em mesas pagas e transmissões. Veja a [licença](LICENS
 ## English
 
 Drag a creature from a D&D 5e compendium onto the scene and choose how its token looks. The actor sheet still comes from the compendium you dragged it from; only the token's appearance changes.
+
+### AI Disclosure
+
+This module was developed with assistance from AI coding tools, including OpenAI Codex and Neon 4. That assistance included writing code, debugging, and drafting technical documentation. The maintainer directs development and is responsible for releases and ongoing maintenance.
+
+The module does not use AI at runtime. The token picker was tested in Foundry VTT 14.368 with D&D 5e 6.1.1.
+
+### Installation and usage
 
 1. In Foundry, go to **Add-on Modules → Install Module** and enter the release's `module.json` URL.
 2. Enable **Token Palette** in a D&D 5e world.
