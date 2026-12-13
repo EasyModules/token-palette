@@ -29,9 +29,9 @@ O módulo não usa IA durante o jogo. O seletor de arte foi testado no Foundry V
 2. Ative **Token Palette** em um mundo D&D 5e.
 3. Como mestre, arraste uma criatura de um compêndio compatível para a cena. Quando houver mais de uma aparência, escolha a sua e confirme.
 
-O módulo procura no SRD 5.2, no SRD 5.1 e nos módulos oficiais Manual dos Monstros e Livro do Jogador, quando disponíveis. Os livros são opcionais e suas artes não vêm no ZIP. Quando não há alternativa, o token mantém a arte de origem.
+O módulo procura arte no SRD 5.2, no SRD 5.1 e nos compêndios oficiais do **Manual dos Monstros**, do **Livro do Jogador** e do **Guia do Mestre**. Os livros são opcionais e suas artes não vêm no ZIP. Quando não há alternativa, o token mantém a arte de origem e o mestre recebe uma notificação temporária.
 
-Nas configurações do módulo, você também pode escolher **Usar arte do SRD automaticamente** para criaturas arrastadas do Manual. A ordem é SRD 5.2, SRD 5.1 e, se nenhum tiver alternativa, a arte de origem. No modo padrão, o seletor também mostra as variantes disponíveis sem repetir a mesma arte entre os dois SRDs.
+Nas configurações do módulo, você também pode escolher **Usar arte do SRD automaticamente** para criaturas arrastadas do Manual. A ordem é SRD 5.2, SRD 5.1 e, se nenhum tiver alternativa, a arte de origem. No modo padrão, as variantes têm cartões separados. Artes iguais nos dois SRDs aparecem uma vez. Arquivos idênticos entre livros também compartilham um cartão quando a configuração visual é a mesma. Use **Enter** para confirmar a variante selecionada e **Esc** para cancelar.
 
 Requer Foundry VTT v14 e D&D 5e 6.1 ou posterior. Testado no Foundry 14.368 com D&D 5e 6.1.1.
 
@@ -49,13 +49,13 @@ The module does not use AI at runtime. The token picker was tested in Foundry VT
 
 ### Installation and usage
 
-1. In Foundry, go to **Add-on Modules → Install Module** and enter the release's `module.json` URL.
+1. In Foundry, go to **Add-on Modules → Install Module** and paste the [manifest URL](https://github.com/EasyModules/token-palette/releases/latest/download/module.json).
 2. Enable **Token Palette** in a D&D 5e world.
 3. As GM, drag a creature from a supported compendium onto the scene. If there is more than one appearance, choose one and confirm.
 
-The picker checks SRD 5.2, SRD 5.1 and, when available, the official Monster Manual and Player's Handbook modules. The books are optional and their art is not included in the ZIP. If no alternative is available, the token keeps its original art.
+The picker checks SRD 5.2, SRD 5.1, and the official **Monster Manual**, **Player’s Handbook**, and **Dungeon Master’s Guide** compendiums. The books are optional and their art is not included in the ZIP. If no alternative is available, the token keeps its original art and the GM receives a temporary notification.
 
-In the settings, you can also automatically use SRD art for creatures dragged from the Monster Manual. This mode prefers SRD 5.2, falls back to SRD 5.1, and keeps the original art if neither has a match. The default picker shows available variants without duplicating the same artwork across the two SRD packs.
+In the settings, you can also automatically use SRD art for creatures dragged from the Monster Manual. This mode prefers SRD 5.2, falls back to SRD 5.1, and keeps the original art if neither has a match. The default picker shows each available variant on its own card. The same SRD art is shown once, and identical files across official books share a card when their visual settings match. Press **Enter** to confirm your selection or **Esc** to cancel.
 
 Requires Foundry VTT v14 and D&D 5e 6.1 or later. Tested on Foundry 14.368 with D&D 5e 6.1.1.
 
